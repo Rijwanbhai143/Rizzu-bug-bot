@@ -1,17 +1,7 @@
-# Token bot dari @BotFather
-BOT_TOKEN=9233741710:AAF2Pu3JVNc_HAaJ9nS112CHLBN4hPK1yo0
-# Telegram user ID owner (hardcode, bisa cek ID lewat @userinfobot)
+BOT_TOKEN=9233741710:AAG9pYO5TxU_MuaGcTli0sGzeC2_M-4uFzs
 OWNER_ID=7969092612
-
-# Username telegram owner (tanpa @), buat tombol contact di /start
 OWNER_USERNAME=rbxrajababu786
-
 FORCE_JOIN_CHANNEL=@rbxranababu786,@rijwanbagwan786
-
-# URL foto atau vidio buat menu /start
 MENU_VIDEO_URL=https://raw.githubusercontent.com/Renn-777/menu/main/a0d679a672c67f688dfe3aa3148b8ef6_720w.mp4
 MENU_PHOTO_URL=https://files.catbox.moe/r0e4m4.jpg
-# Global media type for all menu blocks: video atau photo
-# Kalau mau ganti ke photo, tinggal ubah jadi photo.
 MENU_MEDIA_TYPE=photo
-
